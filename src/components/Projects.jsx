@@ -8,8 +8,7 @@ const projects = [
     description:
       "A personal portfolio website to showcase my skills and projects including AI Voice Assistant.",
     techStack: ["React.js", "Tailwind CSS", "AI"],
-    // abhi isko comment kiya hu taki baad me host kake fir yaha link lagau
-    //  liveLink: "https://portfoliomehak.vercel.app/",
+    liveLink: "https://peetambar-chaurasiya-ai-portfolio.netlify.app/",
     image: portfolio,
   },
   {
@@ -25,7 +24,7 @@ const Projects = () => {
   return (
     <section
       id="projects"
-      className="w-full py-12 bg-[#0F172A] text-white text-center"
+      className="w-full py-20 bg-[#0F172A] text-white text-center"
     >
       <h2 className="text-3xl font-bold text-[#F9A826] mb-8">Projects</h2>
 

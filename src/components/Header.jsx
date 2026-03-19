@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-scroll";
 import { FiMenu, FiX } from "react-icons/fi";
+import Logo from "./Logo";
 
 const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -10,7 +11,7 @@ const Header = () => {
       <div className="max-w-6xl mx-auto flex justify-between items-center">
         {/* Logo / Title */}
         <h1 className="text-[#F5F5F5] text-xl md:text-2xl font-semibold">
-          Portfolio
+        <Logo />
         </h1>
 
         {/* Desktop Navigation (Aligned Right) */}

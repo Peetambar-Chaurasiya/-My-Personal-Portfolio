@@ -17,20 +17,22 @@ const Hero = ({ startAssistant, stopAssistant }) => {
   return (
     <section
       id="home"
-      className="w-full min-h-screen flex items-center justify-center bg-[#16202A] text-white relative overflow-hidden"
+      className="w-full min-h-screen flex items-center justify-center bg-[#16202A] 
+      text-white relative overflow-hidden"
     >
-      <div className="max-w-6xl mx-auto flex flex-col-reverse md:flex-row items-center px-6 md:px-12 sm:px-4 relative z-10">
+      <div className="max-w-6xl mx-auto flex flex-col-reverse md:flex-row items-center 
+      px-6 md:px-12 sm:px-4 relative z-10">
         {/* Left Content */}
         <div className="md:w-1/2 text-center md:text-left animate-fadeInUp px-4 sm:px-2">
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4">
             Hi, I'm Peetambar Chaurasiya
           </h1>
-          <h2 className="text-lg sm:text-xl md:text-2xl font-medium text-[#F9A826] mb-6">
-            web Developer
+          <h2 className="text-lg sm:text-xl md:text-3xl font-medium text-[#F9A826] mb-6">
+            Aspiring web Developer & Tech Enthusiast
           </h2>
-          <p className="text-base sm:text-lg text-gray-300 mb-6">
-            I create visually appealing and highly functional web applications
-            using my Web Dev Skills and AI.
+          <p className="text-base sm:text-lg text-gray-300 mb-6 leading-relaxed">
+            I am a Passionate Fresher Dedicated to creating visually appealing and highly 
+            functional web applications. Always eager to learn new technologies and solve complex problems through code. 
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
             <a

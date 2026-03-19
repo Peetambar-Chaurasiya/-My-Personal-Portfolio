@@ -34,7 +34,7 @@ const Skills = () => {
   ];
 
   return (
-    <section id="skills" className="w-full py-12 bg-[#0F172A] text-white">
+    <section id="skills" className="w-full py-20 bg-[#0F172A] text-white">
       <div className="max-w-6xl mx-auto px-6">
         <h2 className="text-3xl font-bold text-[#F9A826] text-center mb-8">
           Skills
